@@ -1,0 +1,6 @@
+{
+  "name": "QR Restaurant Order System",
+  "description": "A QR-based restaurant ordering system with real-time admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
